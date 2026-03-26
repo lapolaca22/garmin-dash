@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Garmin session tokens (contain auth credentials — never commit)
+garmin_tokens/
+
+# Secrets
+.env
+*.env
+
+# Frontend
+node_modules/
+frontend/dist/

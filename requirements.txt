@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+garminconnect
+python-dotenv
+pydantic
